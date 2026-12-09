@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Anas Alasmar · AI Engineer & Flutter Developer</title>
+  <meta name="description" content="Anas Alasmar builds AI systems, multi-agent orchestration and products for real businesses in Algeria: Wajed, Waqtach, Orchestra and an Algerian-dialect text-to-speech model." />
+  <meta property="og:title" content="Anas Alasmar · AI Engineer & Flutter Developer" />
+  <meta property="og:description" content="AI systems, agent orchestration, speech synthesis and real products." />
+  <meta property="og:image" content="assets/img/wajed-shot.webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <a class="skip" href="#work">Skip to projects</a>
+
+  <header class="nav">
+    <a class="brand" href="#top">Anas&nbsp;Alasmar</a>
+    <nav aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#more">More</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <p class="eyebrow">AI Engineer · Flutter Developer · Algeria</p>
+      <h1>I build AI that does real work, and the products around it.</h1>
+      <p class="lede">
+        From fine-tuning a text-to-speech model for the Algerian dialect to orchestrating teams of AI agents
+        under strict governance, I like problems where the model is only half the answer. The other half is a
+        product people actually use: a café that stops shouting order numbers, a clinic whose patients wait at home.
+      </p>
+      <div class="cta">
+        <a class="btn primary" href="#work">See my work</a>
+        <a class="btn" href="https://github.com/AnasGT" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/anas-alasmar-a76211302" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+      <ul class="facts" aria-label="Highlights">
+        <li><strong>4</strong><span>featured AI &amp; product builds</span></li>
+        <li><strong>2</strong><span>startups in progress: Wajed &amp; Waqtach</span></li>
+        <li><strong>M1</strong><span>student in AI</span></li>
+      </ul>
+    </section>
+
+    <!-- FEATURED -->
+    <section id="work" class="section">
+      <div class="section-head">
+        <span class="num">01</span>
+        <h2>Selected work</h2>
+      </div>
+
+      <!-- Wajed -->
+      <article class="project">
+        <div class="project-media wajed">
+          <img src="assets/img/wajed-shot.webp" alt="A phone showing a Wajed notification: Your order #27 is ready" width="1200" height="675" loading="lazy" />
+        </div>
+        <div class="project-body">
+          <div class="project-title">
+            <img class="logo-sm" src="assets/img/wajed.webp" alt="" width="40" height="40" />
+            <h3>Wajed · واجد</h3>
+            <span class="tag live">Live</span>
+          </div>
+          <p class="pitch">Turns the customer's phone into the restaurant pager. No app, no extra hardware.</p>
+          <p>
+            Staff type an order number and show a QR code. The customer scans it and sits down; when the order is called,
+            the phone rings in the browser and the screen turns gold. Includes a live staff board, tablet pairing with a
+            6-digit code, owner analytics and a printable QR poster. Arabic-first, with Algerian Arabic copy.
+          </p>
+          <p class="mine">I also built the brand, the marketing plan and a Python tool that generates a personalised promo video for each restaurant.</p>
+          <ul class="stack"><li>Next.js</li><li>React 19</li><li>Python</li><li>i18n AR/FR/EN</li><li>Branding</li></ul>
+          <div class="links">
+            <a href="https://wajed.food" target="_blank" rel="noopener">wajed.food ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Waqtach -->
+      <article class="project reverse">
+        <div class="project-media waqtach">
+          <div class="queue" aria-hidden="true">
+            <img src="assets/img/waqtach.png" alt="" width="640" height="126" />
+            <div class="queue-card">
+              <span class="q-label">Now serving</span>
+              <span class="q-big">#14</span>
+              <span class="q-sub">6 before you · about 40 min</span>
+              <span class="q-bar"><i></i></span>
+            </div>
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-title">
+            <h3>Waqtach · وقتاش؟</h3>
+            <span class="tag">Team project</span>
+          </div>
+          <p class="pitch">A live patient queue for doctors and clinics in Algeria. Patients wait at home, not in the waiting room.</p>
+          <p>
+            A B2B SaaS: the patient takes a number, then follows the queue live on their phone: how many people are ahead,
+            the number being seen, and an estimate learned from the day's real pace. Free for patients, with no account
+            and no app; clinics pay a monthly subscription.
+          </p>
+          <ul class="stack"><li>Next.js 16</li><li>TypeScript</li><li>Tailwind 4</li><li>shadcn/ui</li><li>RTL &amp; i18n</li></ul>
+        </div>
+      </article>
+
+      <!-- Orchestra -->
+      <article class="project">
+        <div class="project-media orchestra">
+          <img src="assets/img/orchestra-arch.webp" alt="Orchestra architecture: planner, department agents, governance gate, reporter" width="952" height="538" loading="lazy" />
+        </div>
+        <div class="project-body">
+          <div class="project-title">
+            <h3>Orchestra</h3>
+            <span class="tag">Hackathon · Team AOT</span>
+          </div>
+          <p class="pitch">A meta-orchestrator that assembles AI agent teams on the fly, with governance that can't be bypassed.</p>
+          <p>
+            A plain-language request, like <em>“approve a $95k purchase”</em>, becomes a governed workflow. A planner agent picks
+            the departments and workers per request; deterministic overseers check hard rules and spend ceilings; risky
+            actions freeze until a named human (CISO, CFO, DPO) clears them. Every step is streamed live and kept as an audit trail.
+          </p>
+          <ul class="stack"><li>LangGraph</li><li>Multi-agent</li><li>Python</li><li>Human-in-the-loop</li><li>Policy-as-code</li></ul>
+          <div class="links">
+            <a href="https://github.com/MeD-bouzekri/AOT-backend-AI" target="_blank" rel="noopener">Backend ↗</a>
+            <a href="https://github.com/MeD-bouzekri/AOT-frontend" target="_blank" rel="noopener">Frontend ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- TTS -->
+      <article class="project reverse">
+        <div class="project-media tts">
+          <img src="assets/img/tts-app.webp" alt="Desktop app playing synthesized Algerian Arabic speech with word-by-word subtitles" width="1200" height="643" loading="lazy" />
+        </div>
+        <div class="project-body">
+          <div class="project-title">
+            <h3>Algerian Dialect TTS</h3>
+            <span class="tag">Final-year project</span>
+          </div>
+          <p class="pitch">Text-to-speech for Algerian Arabic, a dialect most speech models don't speak.</p>
+          <p>
+            A full pipeline: collecting Algerian audio from YouTube, cleaning and enriching transcripts, then fine-tuning
+            the XTTS model in two stages, from a small dataset to a larger one with better preprocessing. A PySide desktop
+            app plays the generated speech with synced, word-by-word subtitles.
+          </p>
+          <ul class="stack"><li>XTTS</li><li>PyTorch</li><li>Data pipeline</li><li>Fine-tuning</li><li>PySide</li></ul>
+          <div class="links">
+            <a href="https://github.com/AnasGT/text-to-speech_Algerian_Dialect" target="_blank" rel="noopener">Code ↗</a>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- MORE -->
+    <section id="more" class="section">
+      <div class="section-head">
+        <span class="num">02</span>
+        <h2>More projects</h2>
+      </div>
+      <div class="grid">
+        <a class="card" href="https://anasgt.github.io/Hanini-website/" target="_blank" rel="noopener">
+          <span class="card-kind">Web</span>
+          <h3>Hanini</h3>
+          <p>Responsive website built from scratch with HTML and CSS.</p>
+          <span class="card-link">View live ↗</span>
+        </a>
+        <a class="card" href="https://github.com/AnasGT/hum121-quiz" target="_blank" rel="noopener">
+          <span class="card-kind">Web · AI</span>
+          <h3>HUM 121 Quiz</h3>
+          <p>Practice quiz for an Arabic communication course, with a draggable AI tutor.</p>
+          <span class="card-link">Code ↗</span>
+        </a>
+        <a class="card" href="https://github.com/AnasGT/ML-project" target="_blank" rel="noopener">
+          <span class="card-kind">Machine learning</span>
+          <h3>ML Foundations</h3>
+          <p>Regression, SVM, decision trees, random forests, k-means and cross-validation, worked end to end.</p>
+          <span class="card-link">Code ↗</span>
+        </a>
+        <a class="card" href="https://github.com/AnasGT/Football-Game-Flutter-App" target="_blank" rel="noopener">
+          <span class="card-kind">Flutter</span>
+          <h3>Football Team</h3>
+          <p>A small Flutter game where you build your own football team.</p>
+          <span class="card-link">Code ↗</span>
+        </a>
+        <a class="card" href="https://github.com/AnasGT/Numbers-Game---Chat-System" target="_blank" rel="noopener">
+          <span class="card-kind">TypeScript</span>
+          <h3>Numbers Duel</h3>
+          <p>Two-player guessing game with a chat system: each player hides a number, the other hunts it.</p>
+          <span class="card-link">Code ↗</span>
+        </a>
+        <div class="card muted">
+          <span class="card-kind">Flutter · Firebase</span>
+          <h3>Private apps</h3>
+          <p>An expense tracker and a stock manager for products imported from many factories.</p>
+          <span class="card-link">Private repos</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <div class="section-head">
+        <span class="num">03</span>
+        <h2>What I work with</h2>
+      </div>
+      <div class="skills">
+        <div><h3>AI &amp; ML</h3><p>Python, PyTorch, NumPy, scikit-learn, speech synthesis (XTTS), computer vision, LLM agents, LangGraph</p></div>
+        <div><h3>Mobile</h3><p>Flutter, Dart, Firebase</p></div>
+        <div><h3>Web</h3><p>Next.js, React, TypeScript, Tailwind, HTML/CSS, i18n &amp; RTL</p></div>
+        <div><h3>Backend</h3><p>FastAPI, Node.js, SQL, MongoDB</p></div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <h2>Let's build something.</h2>
+      <p>Open to internships, freelance work and AI product ideas.</p>
+      <div class="cta">
+        <a class="btn primary" href="mailto:anasalasmar10@gmail.com">Email me</a>
+        <a class="btn" href="https://www.linkedin.com/in/anas-alasmar-a76211302" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/AnasGT" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://www.instagram.com/anas_.alasmar" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">© <span id="y">2026</span> Anas Alasmar</footer>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
