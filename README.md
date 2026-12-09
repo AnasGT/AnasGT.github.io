@@ -13,7 +13,7 @@ My personal portfolio: AI systems, agent orchestration, speech synthesis and the
 
 ## Tech
 
-Plain HTML and CSS, no build step. Hosted on GitHub Pages.
+Hand-written HTML, CSS and vanilla JS, no framework and no build step. Every project demo is rendered live in code. Includes an interactive shell and a Ctrl+K command palette. Hosted on GitHub Pages.
 
 ```bash
 python -m http.server 8000   # then open http://localhost:8000
